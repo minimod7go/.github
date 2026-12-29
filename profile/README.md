@@ -11,7 +11,7 @@ We make mods for two Unity games, Escape from Duckov and Probably Stolen, and th
 | 仓库 | 用途 |
 | --- | --- |
 | [ducky-cli](https://github.com/minimod7go/ducky-cli) | 命令行工具：把 mod 打包成 `.nupkg` 发到 NuGet，或者发布到 Steam 创意工坊。`npm install -g @ducky7go/ducky-cli`（[npm](https://www.npmjs.com/package/@ducky7go/ducky-cli)） |
-| [action-ducky-nuget](https://github.com/minimod7go/action-ducky-nuget) | GitHub Action：读取 mod 的 `info.ini`，生成 `.nuspec`，打包并发布到 NuGet。用法 `uses: minimod7go/action-ducky-nuget@v1` |
+| [action-ducky-nuget](https://github.com/minimod7go/action-ducky-nuget) | GitHub Action：读取 mod 的 `info.ini`，生成 `.nuspec`，打包并发布到 NuGet。用法 `uses: minimod7go/action-ducky-nuget@v1.1.2` |
 | [dukcy-package-spec](https://github.com/minimod7go/dukcy-package-spec) | mod 打包规范：文件夹结构、元数据、扩展字段、本地化和 NuGet 打包 |
 | [sdk_build_dependency](https://github.com/minimod7go/sdk_build_dependency) | 游戏的托管程序集（DLL），构建和 CI 不需要装游戏也能编译 |
 
