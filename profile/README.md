@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/minimod7go/.github/main/profile/avatar.png" alt="minimod7go 头像：戴游戏耳机的 Hagicode 猫" width="160">
 
-我们给两款 Unity 游戏做 mod：《逃离鸭科夫》（Escape from Duckov）和《深空当铺：可能是偷的》（Probably Stolen），也做打包、发布 mod 的工具。mod 本身的仓库不公开，下面列的是公开的工具和规范。
+我们给《逃离鸭科夫》（Escape from Duckov）、《深空当铺：可能是偷的》（Probably Stolen）和《泰拉瑞亚》（Terraria）做 mod，《以撒的结合：重生》（The Binding of Isaac: Rebirth）的 mod 刚开始准备。我们也做打包、发布 mod 的工具。mod 本身的仓库不公开，下面列的是公开的工具和规范。
 
-We make mods for two Unity games, Escape from Duckov and Probably Stolen, and the tools that package and publish them. The mod repositories are private; the tooling below is public.
+We make mods for Escape from Duckov, Probably Stolen and Terraria, and are getting started on The Binding of Isaac: Rebirth. We also make tools that package and publish mods. The mod repositories are private; the tooling below is public.
 
 ## 《逃离鸭科夫》mod 工具链
 
