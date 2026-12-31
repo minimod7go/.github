@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  /* Colors follow DESIGN.md of minimod7go.hagicode.com. */
+  :root { --ink:#0e0e12; --panel:#1b1e2a; --line:#2e3346; --text:#eef0f6; --muted:#a3a9bd; --sun:#ffd60a; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1600px; height:640px; overflow:hidden; background:var(--ink); color:var(--text);
+         font-family:system-ui,-apple-system,sans-serif; border:2px solid var(--line); border-radius:24px; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:54px 56px 0; }
+  .brand { display:flex; align-items:center; gap:28px; }
+  .brand img { width:128px; height:128px; border-radius:24px; }
+  h1 { font-size:88px; font-weight:900; line-height:1; letter-spacing:-.02em; }
+  p { margin-top:14px; font-size:34px; color:var(--muted); }
+  .url { background:var(--sun); color:var(--ink); font-size:44px; font-weight:800; padding:24px 40px; border-radius:999px; }
+  .shelf { display:flex; justify-content:center; gap:20px; margin-top:64px; }
+  .shelf img { height:270px; border-radius:12px; border:2px solid var(--line); }
+  .base { height:14px; margin:18px 40px 0; border-radius:999px; background:var(--panel); }
+</style>
+<header>
+  <div class="brand">
+    <img src="../profile/avatar.png" alt="">
+    <div><h1>minimod7go</h1><p>Game mods we make</p></div>
+  </div>
+  <div class="url">minimod7go.hagicode.com&nbsp;→</div>
+</header>
+<div class="shelf"></div>
+<div class="base"></div>
+<script>
+  const mods = '../../minimod7go.hagicode.com/src/assets/mods';
+  for (const id of ['ducky-fpsgo', 'hagicode-stonlen7-dumpinggrid', 'hagicode-protectjeff', 'hagicode-stonlen7-fireeyes'])
+    document.querySelector('.shelf').insertAdjacentHTML('beforeend', `<img src="${mods}/${id}/preview.png">`);
+</script>

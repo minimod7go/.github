@@ -9,7 +9,9 @@ minimod7go 组织的 `.github` 仓库。GitHub 在组织页面上显示 `profile
 ## 目录
 
 - `profile/README.md`：组织主页，中文为主，附英文简介。
-- `profile/avatar.png`：组织主页里显示的头像图片。
+- `profile/avatar.png`：组织头像，头图里用它。
+- `profile/hero.png`：主页头图，链接到官网。生成文件，不手改：改 `assets-src/hero.html` 后跑 `sh assets-src/make.sh`。
+- `assets-src/`：头图的源文件。模组封面取自旁边克隆的 `minimod7go.hagicode.com` 仓库，配色沿用它的 `DESIGN.md`。头图是深色卡片，深浅主题共用一张；图上只用英文。
 - `README.md`：本仓库自身的说明，不显示在组织主页上。
 - `.hagicode/project.yaml`：在 `skillKits` 里声明 `hagicode-extend`（workflow 为 `local-hub-source`）和 pas-if 的 Kit（固定名称 `newbe:pas-if`，里面有 `github-profile` skill）。
 - `.gitea/workflows/sync-main.yml`：把 NAS 上的 `main` 快进同步到 GitHub。
