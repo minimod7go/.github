@@ -8,9 +8,9 @@
 
 **Official website: [minimod7go.hagicode.com/en](https://minimod7go.hagicode.com/en/)** for our mods and in-game screenshots.
 
-我们给《逃离鸭科夫》（Escape from Duckov）、《深空当铺：可能是偷的》（Probably Stolen）和《泰拉瑞亚》（Terraria）做 mod，《以撒的结合：重生》（The Binding of Isaac: Rebirth）的 mod 刚开始准备。我们也做打包、发布 mod 的工具。mod 本身的仓库不公开，下面列的是公开的工具和规范。
+我们给《逃离鸭科夫》（Escape from Duckov）、《深空当铺：可能是偷的》（Probably Stolen）、《泰拉瑞亚》（Terraria）和《以撒的结合：重生》（The Binding of Isaac: Rebirth）做 mod。我们也做打包、发布 mod 的工具。mod 本身的仓库不公开，下面列的是公开的工具和规范。
 
-We make mods for Escape from Duckov, Probably Stolen and Terraria, and are getting started on The Binding of Isaac: Rebirth. We also make tools that package and publish mods. The mod repositories are private; the tooling below is public.
+We make mods for Escape from Duckov, Probably Stolen, Terraria and The Binding of Isaac: Rebirth. We also make tools that package and publish mods. The mod repositories are private; the tooling below is public.
 
 ## 《逃离鸭科夫》mod 工具链
 
